@@ -1,8 +1,8 @@
-💸 Google Pay Expense Sharing
+## 💸 Google Pay Expense Sharing
 📌 Overview
 This project is an expense-sharing application inspired by the Google Pay expense split feature. It allows multiple users to add, split, and track shared expenses.
 
-🚀 Core Features
+## 🚀 Core Features
 Add expenses among multiple users
 Split expenses:
 Equal split
@@ -10,7 +10,7 @@ Custom split
 Track expenses between users
 Maintain transaction history
 
-⚙️ Functional Requirements
+## ⚙️ Functional Requirements
 Add expenses with:
 Description
 Amount
@@ -18,22 +18,22 @@ Automatically calculate shared amounts
 Display balances between users
 Provide a summary of expenses
 
-🛠️ Technology Stack
+## 🛠️ Technology Stack
 Python
 Jupyter Notebook
 
-📂 Project Structure
+## 📂 Project Structure
 Google_pay_expense_sharing/
 │── Google_pay_expense_sharing_ipynb.ipynb
 │── README.md
 
-▶️ How to Run
+## ▶️ How to Run
 Open Jupyter Notebook
 Load the file:
 Google_pay_expense_sharing_ipynb.ipynb
 Run all cells step by step
 
-📊 Example Usage
+## 📊 Example Usage
 Add users
 Add an expense with amount and description
 Choose split type (equal/custom)
