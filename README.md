@@ -11,16 +11,16 @@ This project is an expense-sharing application inspired by the Google Pay expens
 - Maintain transaction history
 
 ## ⚙️ Functional Requirements
-Add expenses with:
-Description
-Amount
-Automatically calculate shared amounts
-Display balances between users
-Provide a summary of expenses
+- Add expenses with:
+- Description
+- Amount
+- Automatically calculate shared amounts
+- Display balances between users
+- Provide a summary of expenses
 
 ## 🛠️ Technology Stack
-Python
-Jupyter Notebook
+- Python
+- Jupyter Notebook
 
 ## 📂 Project Structure
 Google_pay_expense_sharing/
@@ -28,16 +28,16 @@ Google_pay_expense_sharing/
 │── README.md
 
 ## ▶️ How to Run
-Open Jupyter Notebook
-Load the file:
-Google_pay_expense_sharing_ipynb.ipynb
-Run all cells step by step
+- Open Jupyter Notebook
+- Load the file:
+- Google_pay_expense_sharing_ipynb.ipynb
+- Run all cells step by step
 
 ## 📊 Example Usage
-Add users
-Add an expense with amount and description
-Choose split type (equal/custom)
-View calculated balances
+- Add users
+- Add an expense with amount and description
+- Choose split type (equal/custom)
+- View calculated balances
 
 ## 📸 Screenshots
 
