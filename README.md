@@ -6,9 +6,9 @@ This project is an expense-sharing application inspired by the Google Pay expens
 - Add expenses among multiple users
 - Split expenses:
 - Equal split
-Custom split
-Track expenses between users
-Maintain transaction history
+- Custom split
+- Track expenses between users
+- Maintain transaction history
 
 ## ⚙️ Functional Requirements
 Add expenses with:
