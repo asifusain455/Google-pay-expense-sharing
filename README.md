@@ -1,6 +1,12 @@
 ## 💸 Google Pay Expense Sharing
 📌 Overview
 This project is an expense-sharing application inspired by the Google Pay expense split feature. It allows multiple users to add, split, and track shared expenses.
+## problem statement, approaches and business solution
+Problem: Manually calculating shared expenses between friends or groups can cause calculation errors and confusion.
+
+Approach: Equal and custom expense splitting, balance calculations and transaction tracking.
+
+Business Solution: Can support expense management for groups, roommates, travel teams and small organizations.
 
 ## 🚀 Core Features
 - Add expenses among multiple users
